@@ -269,6 +269,14 @@
     n.classList.toggle('err', n.value.trim().length < 2);
     p.classList.toggle('err', p.value.replace(/\D/g, '').length < 9);
     if ($$('.err', e.target).length) return;
+    const body = [
+      `${T('f_route')}: ${T('r' + fRoute.value)}`,
+      `${T('f_type')}: ${ROUTES[+fRoute.value].air ? T('ty_air') : T('ty' + $('#fType input:checked').value)}`,
+      `${T('f_weight')}: ${fW.value} ${T('unit_t')}`,
+      `${T('f_name')}: ${n.value.trim()}`,
+      `${T('f_phone')}: ${p.value.trim()}`
+    ].join('\n');
+    location.href = `mailto:nodirbekbs@gmail.com?subject=${encodeURIComponent('INTER S GLOBAL — ' + T('nav_cta'))}&body=${encodeURIComponent(body)}`;
     $('#formOk').hidden = false;
     gsap.from('#formOk', { y: 10, opacity: 0, duration: .5 });
     e.target.reset(); calc();

@@ -119,7 +119,7 @@
     f_name_ph: ['Как к вам обращаться', 'Your name', 'Ismingiz', '성함'],
     f_phone: ['Телефон', 'Phone', 'Telefon', '연락처'],
     f_submit: ['Отправить заявку', 'Send request', 'Arizani yuborish', '문의 보내기'],
-    f_ok: ['Заявка принята. Менеджер позвонит в течение рабочего дня.', 'Request received. A manager will call you within one business day.', 'Ariza qabul qilindi. Menejer bir ish kuni ichida qoʻngʻiroq qiladi.', '문의가 접수되었습니다. 담당자가 영업일 하루 안에 연락드리겠습니다.'],
+    f_ok: ["Открылось письмо с вашей заявкой. Нажмите «Отправить» в почтовой программе или позвоните нам.", "An email with your request has opened. Press Send in your mail app, or give us a call.", "Arizangiz bilan xat ochildi. Pochta dasturida «Yuborish»ni bosing yoki bizga qoʻngʻiroq qiling.", "문의 내용이 담긴 이메일이 열렸습니다. 메일 앱에서 전송을 누르시거나 전화 주세요."],
 
     ft_uz: ['Узбекистан · Ташкент', 'Uzbekistan · Tashkent', 'Oʻzbekiston · Toshkent', '우즈베키스탄 · 타슈켄트'],
     ft_kz: ['Казахстан · Алматы', 'Kazakhstan · Almaty', 'Qozogʻiston · Almati', '카자흐스탄 · 알마티'],
@@ -127,7 +127,12 @@
     ft_soc: ['Соцсети', 'Social media', 'Ijtimoiy tarmoqlar', '소셜 미디어'],
     ft_addr: ['Адрес офиса уточняется', 'Office address to be confirmed', 'Ofis manzili aniqlanmoqda', '사무실 주소 확인 중'],
     ft_rep: ['Представительство', 'Representative office', 'Vakolatxona', '대표 사무소'],
-    ft_legal: ['© 2026 INTER S GLOBAL. Демо-контент: контакты и название условные.', '© 2026 INTER S GLOBAL. Demo content: contacts are placeholders.', '© 2026 INTER S GLOBAL. Demo kontent: aloqa maʼlumotlari shartli.', '© 2026 INTER S GLOBAL. 데모 콘텐츠: 연락처는 임시 정보입니다.']
+    ft_phones: ["Телефоны", "Phones", "Telefonlar", "전화"],
+    ft_mail: ["Почта", "Email", "Pochta", "이메일"],
+    ft_director: ["Руководитель", "Management", "Rahbar", "대표"],
+    ft_role: ["Директор", "Director", "Direktor", "대표이사"],
+    ft_site: ["Сайт", "Website", "Veb-sayt", "웹사이트"],
+    ft_legal: ["© 2026 INTER S GLOBAL. Все права защищены.", "© 2026 INTER S GLOBAL. All rights reserved.", "© 2026 INTER S GLOBAL. Barcha huquqlar himoyalangan.", "© 2026 INTER S GLOBAL. 모든 권리 보유."]
   };
 
   const DICT = {};
